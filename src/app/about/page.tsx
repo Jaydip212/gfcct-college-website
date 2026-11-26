@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Image from "next/image";
 import { ArrowUpRight, Quote } from "lucide-react";
 import { Container } from "@/components/layout/page-shell";
@@ -225,7 +225,7 @@ export default function AboutPage() {
         </Container>
       </section>
 
-      <section aria-labelledby="trust" className="border-t border-line/80 py-16">
+      <section id="trust" aria-label="College Development Committee message" className="scroll-mt-28 border-t border-line/80 py-16">
         <Container>
           <div className="rounded-[24px] bg-deep p-8 text-cream sm:p-10 lg:p-12">
             <div className="grid gap-8 lg:grid-cols-[0.75fr_1.25fr] lg:gap-12">
