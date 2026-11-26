@@ -1,0 +1,194 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: var(--font-lora), Georgia, Cambria, "Times New Roman", serif;
+
+  /* Deep teal page field */
+  --color-deep: #072b27;
+  --color-deep-2: #0b3733;
+  --color-pine: #14524a;
+  --color-pine-soft: #cfded7;
+
+  /* Warm paper container */
+  --color-cream: #f8f4ea;
+  --color-cream-2: #f1ebdc;
+  --color-line: #ded6c3;
+  --color-line-soft: #e8e1d1;
+
+  /* Ink */
+  --color-ink: #14201e;
+  --color-ink-soft: #4d5a54;
+
+  /* Academic marker gold */
+  --color-gold: #f2c14e;
+  --color-gold-soft: #f8de9a;
+  --color-gold-deep: #c99a22;
+
+  --radius-container: 2.25rem;
+  --shadow-float: 0 30px 70px -38px rgba(7, 43, 39, 0.45);
+  --shadow-card: 0 18px 40px -30px rgba(7, 43, 39, 0.35);
+}
+
+@layer base {
+  * {
+    min-width: 0;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 7rem;
+  }
+
+  body {
+    background-color: var(--color-deep);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-synthesis-weight: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+    border-radius: 3px;
+  }
+
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-ink);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* ---- Marker highlight used behind selected heading words ---- */
+.marker-hl {
+  position: relative;
+  display: inline-block;
+  z-index: 0;
+  isolation: isolate;
+}
+
+.marker-hl::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: -0.1em;
+  right: -0.1em;
+  bottom: 0.1em;
+  height: 0.46em;
+  background: var(--color-gold);
+  border-radius: 0.4em 0.85em 0.45em 0.9em / 0.75em 0.4em 0.85em 0.5em;
+  transform: rotate(-0.8deg);
+  opacity: 0.95;
+}
+
+.marker-hl::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 0.02em;
+  right: -0.04em;
+  bottom: 0.42em;
+  height: 0.1em;
+  background: linear-gradient(
+    90deg,
+    rgba(242, 193, 78, 0) 0%,
+    var(--color-gold) 6%,
+    var(--color-gold) 94%,
+    rgba(242, 193, 78, 0) 100%
+  );
+  border-radius: 999px;
+  transform: rotate(0.6deg);
+  opacity: 0.75;
+}
+
+/* ---- Entrance animation (JS adds data-visible) ---- */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.75s cubic-bezier(0.22, 0.61, 0.36, 1),
+    transform 0.75s cubic-bezier(0.22, 0.61, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal[data-visible="true"] {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---- Refined underline for inline links ---- */
+.link-quiet {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  transition: text-decoration-color 0.2s ease;
+}
+
+.link-quiet:hover {
+  text-decoration-color: currentColor;
+}
+
+/* ---- Hide scrollbar on horizontal chip rails ---- */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* ---- Screen-reader only ---- */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ---- Fine dot texture for dark panels ---- */
+.dot-field {
+  background-image: radial-gradient(color-mix(in srgb, var(--color-gold) 30%, transparent) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
