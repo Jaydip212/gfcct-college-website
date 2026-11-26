@@ -30,7 +30,7 @@ export default async function HomePage() {
         <Container className="pb-16 pt-10 lg:pb-24 lg:pt-14">
           <div className="grid items-start gap-12 lg:grid-cols-[1.04fr_0.96fr] lg:gap-10">
             <div className="relative z-10 max-w-[38rem] lg:pt-4">
-              <Eyebrow>Akluj, Maharashtra · Since 2007</Eyebrow>
+              <Eyebrow>Akluj, Maharashtra Â· Since 2007</Eyebrow>
 
               <h1
                 id="hero-heading"
@@ -42,7 +42,7 @@ export default async function HomePage() {
 
               <p className="mt-7 max-w-[47ch] text-[16.5px] leading-relaxed text-ink-soft">
                 Greenfingers College of Computer and Technology prepares students from Akluj and the
-                surrounding villages for careers in software, data and computer science — teaching that is
+                surrounding villages for careers in software, data and computer science â€” teaching that is
                 built around the lab, not only the lecture.
               </p>
 
@@ -52,7 +52,7 @@ export default async function HomePage() {
                   <ArrowRight aria-hidden="true" className="h-4 w-4" />
                 </ButtonLink>
                 <ButtonLink href="/admissions" variant="outline">
-                  Admissions 2026–27
+                  Admissions 2026â€“27
                 </ButtonLink>
               </div>
 
@@ -153,7 +153,7 @@ export default async function HomePage() {
               </p>
               <p className="mt-5 text-[16.5px] leading-[1.75] text-ink-soft">
                 The college is affiliated to {site.affiliation}, approved by AICTE and accredited by NAAC
-                with a B grade. Its students come mostly from Akluj, Malshiras and the villages around —
+                with a B grade. Its students come mostly from Akluj, Malshiras and the villages around â€”
                 many of them the first in their family to attend college.
               </p>
 
@@ -164,19 +164,19 @@ export default async function HomePage() {
 
               <dl className="mt-10 grid grid-cols-2 gap-x-8 gap-y-5 border-t border-line pt-6">
                 <div>
-                  <dt className="text-[10px] uppercase tracking-[0.14em] text-ink-soft/80">Affiliation</dt>
+                  <dt className="text-[10px] uppercase tracking-[0.14em] text-ink-soft">Affiliation</dt>
                   <dd className="mt-1 text-[13px] leading-snug text-ink">Solapur University</dd>
                 </div>
                 <div>
-                  <dt className="text-[10px] uppercase tracking-[0.14em] text-ink-soft/80">Approval</dt>
-                  <dd className="mt-1 text-[13px] leading-snug text-ink">AICTE · DTE 16227</dd>
+                  <dt className="text-[10px] uppercase tracking-[0.14em] text-ink-soft">Approval</dt>
+                  <dd className="mt-1 text-[13px] leading-snug text-ink">AICTE Â· DTE 16227</dd>
                 </div>
                 <div>
-                  <dt className="text-[10px] uppercase tracking-[0.14em] text-ink-soft/80">Accreditation</dt>
+                  <dt className="text-[10px] uppercase tracking-[0.14em] text-ink-soft">Accreditation</dt>
                   <dd className="mt-1 text-[13px] leading-snug text-ink">NAAC B Grade</dd>
                 </div>
                 <div>
-                  <dt className="text-[10px] uppercase tracking-[0.14em] text-ink-soft/80">Certification</dt>
+                  <dt className="text-[10px] uppercase tracking-[0.14em] text-ink-soft">Certification</dt>
                   <dd className="mt-1 text-[13px] leading-snug text-ink">ISO 21001:2018</dd>
                 </div>
               </dl>
@@ -245,20 +245,22 @@ export default async function HomePage() {
             <div>
               <dl className="border-t border-line">
                 {whyGfcct.map((item, index) => (
-                  <Reveal key={item.title} delay={index * 60}>
-                    <div className="group grid gap-3 border-b border-line py-6 sm:grid-cols-[auto_1fr] sm:gap-8">
-                      <dt className="font-serif text-[15px] text-ink-soft/70">
-                        {String(index + 1).padStart(2, "0")}
-                      </dt>
-                      <dd>
-                        <h3 className="font-serif text-[1.25rem] font-medium leading-snug text-ink">
-                          {item.title}
-                        </h3>
-                        <p className="mt-1.5 max-w-[52ch] text-[14px] leading-relaxed text-ink-soft">
-                          {item.description}
-                        </p>
-                      </dd>
-                    </div>
+                  <Reveal
+                    key={item.title}
+                    delay={index * 60}
+                    className="group grid gap-3 border-b border-line py-6 sm:grid-cols-[auto_1fr] sm:gap-8"
+                  >
+                    <dt className="font-serif text-[15px] text-ink-soft/70">
+                      {String(index + 1).padStart(2, "0")}
+                    </dt>
+                    <dd>
+                      <h3 className="font-serif text-[1.25rem] font-medium leading-snug text-ink">
+                        {item.title}
+                      </h3>
+                      <p className="mt-1.5 max-w-[52ch] text-[14px] leading-relaxed text-ink-soft">
+                        {item.description}
+                      </p>
+                    </dd>
                   </Reveal>
                 ))}
               </dl>
@@ -273,7 +275,7 @@ export default async function HomePage() {
           <SectionHeading
             eyebrow="Campus life"
             title={<span id="campus-heading">Beyond the timetable.</span>}
-            lead="NSS camps, sport, cultural programmes and a library that stays open to the campus — the part of college that students remember."
+            lead="NSS camps, sport, cultural programmes and a library that stays open to the campus â€” the part of college that students remember."
           />
 
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -349,7 +351,7 @@ export default async function HomePage() {
               </div>
 
               <div>
-                <p className="text-[10.5px] font-semibold uppercase tracking-[0.18em] text-cream/50">
+                <p className="text-[10.5px] font-semibold uppercase tracking-[0.18em] text-cream/65">
                   Published placement lists
                 </p>
                 <ul className="mt-4 border-t border-cream/15">
@@ -362,7 +364,7 @@ export default async function HomePage() {
                         className="group flex items-center justify-between gap-4 py-3.5 transition-colors hover:text-gold"
                       >
                         <span className="font-serif text-[1.15rem]">{record.year}</span>
-                        <span className="flex items-center gap-2 text-[11.5px] text-cream/60 group-hover:text-gold">
+                        <span className="flex items-center gap-2 text-[11.5px] text-cream/70 group-hover:text-gold">
                           {record.label}
                           <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" />
                         </span>
@@ -405,7 +407,7 @@ export default async function HomePage() {
               <ul className="mt-4 divide-y divide-line/80">
                 {homeNotices.map((notice) => (
                   <li key={notice.id} className="py-3">
-                    <p className="text-[10px] font-medium uppercase tracking-[0.14em] text-ink-soft/80">
+                    <p className="text-[10px] font-medium uppercase tracking-[0.14em] text-ink-soft">
                       {notice.category}
                     </p>
                     <p className="mt-1 text-[13px] leading-snug text-ink">
@@ -449,7 +451,7 @@ export default async function HomePage() {
 
             <div className="relative grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
               <div>
-                <Eyebrow>Admissions 2026–27</Eyebrow>
+                <Eyebrow>Admissions 2026â€“27</Eyebrow>
                 <h2
                   id="cta-heading"
                   className="mt-5 max-w-[20ch] font-serif text-[clamp(2rem,3.6vw,3rem)] font-medium leading-[1.06] tracking-[-0.02em] text-ink"
@@ -475,7 +477,7 @@ export default async function HomePage() {
                   href={site.phoneHref}
                   className="mt-1 text-center text-[13px] text-ink-soft hover:text-ink lg:text-right"
                 >
-                  Admission office · {site.phone}
+                  Admission office Â· {site.phone}
                 </a>
               </div>
             </div>

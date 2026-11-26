@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { ArrowRight, CalendarDays, CheckCircle2, FileText, Phone } from "lucide-react";
 import { EnquiryForm } from "@/components/enquiry-form";
 import { Container } from "@/components/layout/page-shell";
@@ -13,7 +13,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Admissions",
   description:
-    "Admission process, eligibility, documents and enquiry form for BCA, B.Sc. (ECS) and M.Sc. (Computer Science) at GFCCT Akluj, academic year 2026–27.",
+    "Admission process, eligibility, documents and enquiry form for BCA, B.Sc. (ECS) and M.Sc. (Computer Science) at GFCCT Akluj, academic year 2026â€“27.",
   path: "/admissions",
 });
 
@@ -35,7 +35,7 @@ export default async function AdmissionsPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Admissions 2026–27"
+        eyebrow="Admissions 2026â€“27"
         title="Admissions are open."
         lead="Applications are invited for BCA, B.Sc. (ECS) and M.Sc. (Computer Science). The process runs through university registration, the college admission form and document verification."
         breadcrumb={[{ label: "Home", href: "/" }, { label: "Admissions" }]}
@@ -55,7 +55,7 @@ export default async function AdmissionsPage() {
           <SectionHeading
             eyebrow="How it works"
             title={<span id="process-heading">Four steps to a seat</span>}
-            lead="Complete the steps in order. Keep your university registration number handy — the college office will ask for it at verification."
+            lead="Complete the steps in order. Keep your university registration number handy â€” the college office will ask for it at verification."
           />
 
           <ol className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
@@ -139,11 +139,11 @@ export default async function AdmissionsPage() {
             <div>
               <Eyebrow>Important dates</Eyebrow>
               <h2 id="dates" className="mt-4 font-serif text-[clamp(1.8rem,3vw,2.4rem)] font-medium leading-[1.1] tracking-[-0.02em] text-ink">
-                The 2026–27 window is open.
+                The 2026â€“27 window is open.
               </h2>
               <p className="mt-4 max-w-[46ch] text-[14px] leading-relaxed text-ink-soft">
                 Registration and admission dates are notified by the university and the college each
-                cycle. This concept site does not display dates it cannot verify — open the official
+                cycle. This concept site does not display dates it cannot verify â€” open the official
                 admission page for the current schedule.
               </p>
 
@@ -156,7 +156,7 @@ export default async function AdmissionsPage() {
                 >
                   <span className="flex items-center gap-3">
                     <CalendarDays aria-hidden="true" className="h-4 w-4 text-pine/70" />
-                    Official admission page 2026–27
+                    Official admission page 2026â€“27
                   </span>
                   <ArrowRight aria-hidden="true" className="h-4 w-4 text-ink-soft" />
                 </a>
@@ -178,7 +178,7 @@ export default async function AdmissionsPage() {
                 >
                   <span className="flex items-center gap-3">
                     <Phone aria-hidden="true" className="h-4 w-4 text-pine/70" />
-                    Admission office · {site.phone}
+                    Admission office Â· {site.phone}
                   </span>
                   <ArrowRight aria-hidden="true" className="h-4 w-4 text-ink-soft" />
                 </a>
@@ -192,7 +192,7 @@ export default async function AdmissionsPage() {
               </h2>
               <div className="mt-4 rounded-2xl border border-gold/50 bg-gold/10 px-5 py-3.5 text-[12px] leading-relaxed text-ink/80">
                 Indicative checklist. The official list is published by the college with each admission
-                notification — confirm before you travel.
+                notification â€” confirm before you travel.
               </div>
 
               <ul className="mt-4 divide-y divide-line/80 rounded-2xl border border-line bg-[#fcfaf3] px-5">
@@ -228,7 +228,7 @@ export default async function AdmissionsPage() {
 
               <dl className="mt-8 space-y-4 text-[13px]">
                 <div>
-                  <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft/80">College office</dt>
+                  <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft">College office</dt>
                   <dd className="mt-1">
                     <a href={site.phoneHref} className="text-ink hover:text-pine">
                       {site.phone}
@@ -236,7 +236,7 @@ export default async function AdmissionsPage() {
                   </dd>
                 </div>
                 <div>
-                  <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft/80">Email</dt>
+                  <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft">Email</dt>
                   <dd className="mt-1">
                     <a href={site.emailHref} className="text-ink hover:text-pine">
                       {site.email}
@@ -244,7 +244,7 @@ export default async function AdmissionsPage() {
                   </dd>
                 </div>
                 <div>
-                  <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft/80">Address</dt>
+                  <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft">Address</dt>
                   <dd className="mt-1 max-w-[32ch] leading-relaxed text-ink-soft">{site.address.full}</dd>
                 </div>
               </dl>

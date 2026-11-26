@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Clock, Mail, MapPin, Navigation, Phone } from "lucide-react";
 import { Container } from "@/components/layout/page-shell";
 import { PageHeader } from "@/components/ui/page-header";
@@ -9,7 +9,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Contact",
   description:
-    "Contact Greenfingers College of Computer and Technology, Akluj — address, phone, email and campus map.",
+    "Contact Greenfingers College of Computer and Technology, Akluj â€” address, phone, email and campus map.",
   path: "/contact",
 });
 
@@ -105,11 +105,11 @@ export default function ContactPage() {
 
               <dl className="mt-6 space-y-4 text-[13px]">
                 <div>
-                  <dt className="text-[10px] uppercase tracking-[0.14em] text-ink-soft/80">Full address</dt>
+                  <dt className="text-[10px] uppercase tracking-[0.14em] text-ink-soft">Full address</dt>
                   <dd className="mt-1 leading-relaxed text-ink">{site.address.full}</dd>
                 </div>
                 <div>
-                  <dt className="text-[10px] uppercase tracking-[0.14em] text-ink-soft/80">Nearest town</dt>
+                  <dt className="text-[10px] uppercase tracking-[0.14em] text-ink-soft">Nearest town</dt>
                   <dd className="mt-1 text-ink">Akluj, Solapur district</dd>
                 </div>
               </dl>

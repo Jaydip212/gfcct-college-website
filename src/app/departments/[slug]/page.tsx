@@ -59,18 +59,18 @@ export default async function DepartmentDetailPage({ params }: DepartmentPagePro
       >
         <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
           <div>
-            <p className="text-[10px] uppercase tracking-[0.14em] text-ink-soft/80">Head of Department</p>
+            <p className="text-[10px] uppercase tracking-[0.14em] text-ink-soft">Head of Department</p>
             <p className="mt-1 text-[14px] text-ink">{department.hod.name}</p>
             <p className="text-[11.5px] text-ink-soft">{department.hod.qualification}</p>
           </div>
           <div>
-            <p className="text-[10px] uppercase tracking-[0.14em] text-ink-soft/80">Programmes</p>
+            <p className="text-[10px] uppercase tracking-[0.14em] text-ink-soft">Programmes</p>
             <p className="mt-1 text-[14px] text-ink">
               {departmentCourses.map((course) => course.shortName).join(" · ")}
             </p>
           </div>
           <div>
-            <p className="text-[10px] uppercase tracking-[0.14em] text-ink-soft/80">Faculty</p>
+            <p className="text-[10px] uppercase tracking-[0.14em] text-ink-soft">Faculty</p>
             <p className="mt-1 text-[14px] text-ink">{members.length} members</p>
           </div>
         </div>

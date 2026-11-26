@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Container } from "@/components/layout/page-shell";
@@ -12,7 +12,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Departments",
   description:
-    "The three academic departments at GFCCT Akluj — Computer Application, Entire Computer Science and Computer Science — with heads of department and programmes.",
+    "The three academic departments at GFCCT Akluj â€” Computer Application, Entire Computer Science and Computer Science â€” with heads of department and programmes.",
   path: "/departments",
 });
 
@@ -49,8 +49,8 @@ export default async function DepartmentsPage() {
                         </Link>
                       </h2>
                       <p className="mt-3 text-[12.5px] text-ink-soft">
-                        Head of Department · {department.hod.name}
-                        <span className="block text-[11.5px] text-ink-soft/80">{department.hod.qualification}</span>
+                        Head of Department Â· {department.hod.name}
+                        <span className="block text-[11.5px] text-ink-soft">{department.hod.qualification}</span>
                       </p>
                     </div>
 
@@ -63,7 +63,7 @@ export default async function DepartmentsPage() {
                               key={course.id}
                               className="rounded-full border border-line bg-cream px-3 py-1 text-[11.5px] text-ink/80"
                             >
-                              {course.shortName} · Intake {course.intake}
+                              {course.shortName} Â· Intake {course.intake}
                             </span>
                           ))}
                         </div>

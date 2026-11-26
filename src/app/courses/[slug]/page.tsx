@@ -141,32 +141,32 @@ export default async function CourseDetailPage({ params }: CoursePageProps) {
 
                 <dl className="mt-5 space-y-4">
                   <div>
-                    <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft/80">Level</dt>
+                    <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft">Level</dt>
                     <dd className="mt-1 flex items-center gap-1.5 text-[14px] text-ink">
                       <GraduationCap aria-hidden="true" className="h-4 w-4 text-pine/70" />
                       {course.levelLabel}
                     </dd>
                   </div>
                   <div>
-                    <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft/80">Duration</dt>
+                    <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft">Duration</dt>
                     <dd className="mt-1 flex items-center gap-1.5 text-[14px] text-ink">
                       <Clock aria-hidden="true" className="h-4 w-4 text-pine/70" />
                       {course.duration}
                     </dd>
                   </div>
                   <div>
-                    <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft/80">Sanctioned intake</dt>
+                    <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft">Sanctioned intake</dt>
                     <dd className="mt-1 flex items-center gap-1.5 text-[14px] text-ink">
                       <Users aria-hidden="true" className="h-4 w-4 text-pine/70" />
                       {course.intake} first-year seats
                     </dd>
                   </div>
                   <div>
-                    <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft/80">Eligibility</dt>
+                    <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft">Eligibility</dt>
                     <dd className="mt-1 text-[13.5px] leading-snug text-ink">{course.eligibility}</dd>
                   </div>
                   <div>
-                    <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft/80">Department</dt>
+                    <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft">Department</dt>
                     <dd className="mt-1">
                       <Link
                         href={`/departments/${course.departmentSlug}`}
@@ -177,7 +177,7 @@ export default async function CourseDetailPage({ params }: CoursePageProps) {
                     </dd>
                   </div>
                   <div>
-                    <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft/80">Affiliation</dt>
+                    <dt className="text-[10.5px] uppercase tracking-[0.14em] text-ink-soft">Affiliation</dt>
                     <dd className="mt-1 text-[13px] leading-snug text-ink-soft">{course.affiliation}</dd>
                   </div>
                 </dl>

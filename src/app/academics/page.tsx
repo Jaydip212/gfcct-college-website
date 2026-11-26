@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, CalendarDays, Clock3, FileText, Layers } from "lucide-react";
 import { Container } from "@/components/layout/page-shell";
@@ -13,7 +13,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Academics",
   description:
-    "Academic programmes, departments and course structure at GFCCT Akluj — BCA, B.Sc. (ECS) and M.Sc. (Computer Science) under Solapur University.",
+    "Academic programmes, departments and course structure at GFCCT Akluj â€” BCA, B.Sc. (ECS) and M.Sc. (Computer Science) under Solapur University.",
   path: "/academics",
 });
 
@@ -85,7 +85,7 @@ export default async function AcademicsPage() {
                       </Link>
                     </h3>
                     <p className="mt-1 text-[13px] text-ink-soft">
-                      {course.levelLabel} · {course.duration} · Intake {course.intake}
+                      {course.levelLabel} Â· {course.duration} Â· Intake {course.intake}
                     </p>
                     <p className="mt-1.5 max-w-[62ch] text-[13px] leading-relaxed text-ink-soft">
                       {course.eligibility}
@@ -124,7 +124,7 @@ export default async function AcademicsPage() {
                   <ul className="mt-4 space-y-1.5">
                     {department.focusAreas.slice(0, 3).map((area) => (
                       <li key={area} className="text-[12.5px] text-ink-soft">
-                        · {area}
+                        Â· {area}
                       </li>
                     ))}
                   </ul>
@@ -155,8 +155,8 @@ export default async function AcademicsPage() {
                 pages published on gfcct.in.
               </p>
 
-              <p className="mt-6 text-[12px] leading-relaxed text-ink-soft/80">
-                Dates and circulars change each term — always check the official page before acting on a
+              <p className="mt-6 text-[12px] leading-relaxed text-ink-soft">
+                Dates and circulars change each term â€” always check the official page before acting on a
                 schedule.
               </p>
             </Reveal>

@@ -95,7 +95,7 @@ export default async function NewsDetailPage({ params }: NewsPageProps) {
 
               {item.sourceUrl ? (
                 <div className="mt-8 rounded-2xl border border-line bg-[#fcfaf3] p-5">
-                  <p className="text-[11px] uppercase tracking-[0.14em] text-ink-soft/80">Source</p>
+                  <p className="text-[11px] uppercase tracking-[0.14em] text-ink-soft">Source</p>
                   <a
                     href={item.sourceUrl}
                     target="_blank"

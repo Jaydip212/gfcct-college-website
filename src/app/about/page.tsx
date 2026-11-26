@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Image from "next/image";
 import { ArrowUpRight, Quote } from "lucide-react";
 import { Container } from "@/components/layout/page-shell";
@@ -21,7 +21,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "About the college",
   description:
-    "The story, vision, mission and leadership of Greenfingers College of Computer and Technology, Akluj — founded in 2007 by Shri Shivparvati Sarvajanik Vikas Trust.",
+    "The story, vision, mission and leadership of Greenfingers College of Computer and Technology, Akluj â€” founded in 2007 by Shri Shivparvati Sarvajanik Vikas Trust.",
   path: "/about",
 });
 
@@ -66,21 +66,21 @@ export default function AboutPage() {
                 </p>
                 <dl className="mt-4 grid gap-x-6 gap-y-3 sm:grid-cols-2">
                   <div>
-                    <dt className="text-[10.5px] uppercase tracking-[0.12em] text-ink-soft/80">Established</dt>
+                    <dt className="text-[10.5px] uppercase tracking-[0.12em] text-ink-soft">Established</dt>
                     <dd className="mt-0.5 text-[13px] text-ink">{site.establishedLabel}</dd>
                   </div>
                   <div>
-                    <dt className="text-[10.5px] uppercase tracking-[0.12em] text-ink-soft/80">Trust</dt>
+                    <dt className="text-[10.5px] uppercase tracking-[0.12em] text-ink-soft">Trust</dt>
                     <dd className="mt-0.5 text-[13px] text-ink">{site.trustName}</dd>
                   </div>
                   <div>
-                    <dt className="text-[10.5px] uppercase tracking-[0.12em] text-ink-soft/80">Affiliation</dt>
+                    <dt className="text-[10.5px] uppercase tracking-[0.12em] text-ink-soft">Affiliation</dt>
                     <dd className="mt-0.5 text-[13px] text-ink">{site.affiliation}</dd>
                   </div>
                   <div>
-                    <dt className="text-[10.5px] uppercase tracking-[0.12em] text-ink-soft/80">Approval &amp; code</dt>
+                    <dt className="text-[10.5px] uppercase tracking-[0.12em] text-ink-soft">Approval &amp; code</dt>
                     <dd className="mt-0.5 text-[13px] text-ink">
-                      {site.approval} · DTE {site.dteCode}
+                      {site.approval} Â· DTE {site.dteCode}
                     </dd>
                   </div>
                 </dl>
@@ -197,7 +197,7 @@ export default function AboutPage() {
                 id="principal-heading"
                 className="mt-4 max-w-[24ch] font-serif text-[clamp(1.9rem,3.3vw,2.7rem)] font-medium leading-[1.08] tracking-[-0.02em] text-ink"
               >
-                “Education prepares a pupil for life.”
+                â€œEducation prepares a pupil for life.â€
               </h2>
 
               <Quote aria-hidden="true" className="mt-6 h-7 w-7 text-gold" />
@@ -232,13 +232,13 @@ export default function AboutPage() {
               <div>
                 <Eyebrow className="text-gold">College Development Committee</Eyebrow>
                 <p className="mt-4 font-serif text-[1.35rem] leading-snug">{trustMessage.name}</p>
-                <p className="mt-1 text-[11.5px] uppercase tracking-[0.14em] text-cream/60">
+                <p className="mt-1 text-[11.5px] uppercase tracking-[0.14em] text-cream/70">
                   {trustMessage.role}
                 </p>
               </div>
               <div>
                 <blockquote className="text-[15px] leading-relaxed text-cream/80">
-                  “{trustMessage.body}”
+                  â€œ{trustMessage.body}â€
                 </blockquote>
                 <a
                   href={trustMessage.sourceUrl}

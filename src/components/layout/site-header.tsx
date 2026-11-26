@@ -8,7 +8,6 @@ import { Menu, Search } from "lucide-react";
 import { MobileMenu } from "@/components/layout/mobile-menu";
 import { SearchDialog } from "@/components/layout/search-dialog";
 import { primaryNav } from "@/data/navigation";
-import { site } from "@/data/site";
 
 export function SiteHeader() {
   const pathname = usePathname();
@@ -27,12 +26,12 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-line/70 bg-cream/90 backdrop-blur-md supports-[backdrop-filter]:bg-cream/75">
       <div className="mx-auto flex w-full max-w-[1240px] items-center justify-between gap-6 px-5 py-3.5 sm:px-8 lg:px-12">
-        <Link href="/" className="flex items-center gap-3" aria-label={`${site.shortName} home`}>
+        <Link href="/" className="flex items-center gap-3">
           <Image
             src="/images/gfcct-logo.png"
             alt=""
-            width={38}
-            height={40}
+            width={40}
+            height={42}
             className="h-10 w-auto"
             priority
           />

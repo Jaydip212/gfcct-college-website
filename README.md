@@ -175,18 +175,39 @@ A professional photo shoot is recommended before launch. See [`docs/CONTENT-SOUR
 
 ---
 
-## 8. Known limitations (demo phase)
+## 8. Testing
+
+Run on the production build in this workspace:
+
+| Check | Result |
+|---|---|
+| `next build` | Pass — 27 static routes generated |
+| `tsc --noEmit` | Pass — 0 errors |
+| `eslint .` | Pass — 0 errors, 0 warnings |
+| Responsive audit at 360 / 390 / 768 / 1024 / 1280 / 1440 px | Pass — `scrollWidth` equals viewport at every width |
+| Console errors across 12 routes | None |
+| Broken images across 12 routes | None |
+| One `h1` per page, skip link present | Pass |
+| Course Finder → `/courses?q=BCA` | Pass — BCA ranks first |
+| Level filter (Postgraduate) | Pass — only M.Sc. (CS) |
+| Site search dialog + keyboard (arrows, Enter, Esc) | Pass |
+| Mobile menu opens; Esc closes | Pass |
+| Enquiry form: empty submit, invalid email, valid submit | Pass — 4 field errors, then demo success state |
+| Lighthouse (homepage, mobile emulation, production build) | Performance **98** · Accessibility **100** · Best Practices **96** · SEO **100** |
+
+---
+
+## 9. Known limitations (demo phase)
 
 - Enquiry form validates but **does not submit** — clearly labelled in the UI.
 - No authentication, admin panel, CMS or database.
 - News, events and notices are the dated public archive; live feeds arrive with the backend.
 - Search is client-side over a static index (~65 records).
 - Faculty designations are limited to Principal / Head of Department / Faculty because ranks are not published.
-- Lighthouse has not been run in this environment; performance claims are not made.
-
+- Lighthouse was run once on the homepage against the production build; other routes were not audited individually.
 ---
 
-## 9. Deployment
+## 10. Deployment
 
 Vercel (recommended):
 
@@ -199,7 +220,7 @@ The build is fully static except for the dynamically rendered route segments tha
 
 ---
 
-## 10. Next phase — backend
+## 11. Next phase — backend
 
 Planned once the demo is approved:
 
@@ -214,6 +235,6 @@ See [`docs/BACKEND-PLAN.md`](docs/BACKEND-PLAN.md).
 
 ---
 
-## 11. Licence and attribution
+## 12. Licence and attribution
 
 Concept work prepared by Jayvik Labs for GFCCT. Institutional content, name, logo and photographs belong to Greenfingers College of Computer and Technology and Shri Shivparvati Sarvajanik Vikas Trust. This repository is not the official website and must not be presented as such until approved and deployed by the college.

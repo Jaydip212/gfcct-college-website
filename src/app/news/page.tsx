@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { ArrowUpRight, CalendarDays } from "lucide-react";
 import { Container } from "@/components/layout/page-shell";
 import { NewsList } from "@/components/news-list";
@@ -63,7 +63,7 @@ export default async function NewsPage() {
                 <ul className="mt-4 divide-y divide-line/80">
                   {notices.slice(0, 6).map((notice) => (
                     <li key={notice.id} className="py-3">
-                      <p className="text-[10px] uppercase tracking-[0.12em] text-ink-soft/80">
+                      <p className="text-[10px] uppercase tracking-[0.12em] text-ink-soft">
                         {notice.category}
                       </p>
                       <p className="mt-1 text-[12.5px] leading-snug text-ink">
@@ -87,7 +87,7 @@ export default async function NewsPage() {
 
               <div className="rounded-2xl bg-deep p-6 text-cream">
                 <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-gold">
-                  Admissions 2026–27
+                  Admissions 2026â€“27
                 </p>
                 <p className="mt-2 font-serif text-lg leading-snug">Applications are open.</p>
                 <ButtonLink href="/admissions" variant="gold" className="mt-4 px-4 py-2 text-[12px]">

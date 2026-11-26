@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import type { Course } from "@/types/content";
 
@@ -21,7 +21,7 @@ export function CourseCard({ course }: { course: Course }) {
 
       <div className="mt-auto flex items-end justify-between gap-4 border-t border-line/80 pt-5">
         <div>
-          <p className="text-[10px] uppercase tracking-[0.16em] text-ink-soft/80">Sanctioned intake</p>
+          <p className="text-[10px] uppercase tracking-[0.16em] text-ink-soft">Sanctioned intake</p>
           <p className="mt-1 font-serif text-2xl leading-none text-ink">{course.intake}</p>
         </div>
         <span className="grid h-9 w-9 place-items-center rounded-full border border-line text-ink transition-colors group-hover:border-deep group-hover:bg-deep group-hover:text-cream">

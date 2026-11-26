@@ -12,11 +12,11 @@ export function SiteFooter() {
           <div>
             <div className="flex items-center gap-3">
               <span className="grid h-12 w-12 place-items-center rounded-full bg-cream">
-                <Image src="/images/gfcct-logo.png" alt="" width={30} height={32} className="h-8 w-auto" />
+                <Image src="/images/gfcct-logo.png" alt="" width={32} height={34} className="h-8 w-auto" />
               </span>
               <div>
                 <p className="font-serif text-xl leading-none">Greenfingers</p>
-                <p className="mt-1.5 text-[10px] uppercase tracking-[0.16em] text-cream/60">
+                <p className="mt-1.5 text-[10px] uppercase tracking-[0.16em] text-cream/70">
                   College of Computer &amp; Technology
                 </p>
               </div>
@@ -86,7 +86,7 @@ export function SiteFooter() {
                 href={link.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[11.5px] text-cream/55 transition-colors hover:text-cream"
+                className="text-[11.5px] text-cream/70 transition-colors hover:text-cream"
               >
                 {link.label}
                 <ArrowUpRight aria-hidden="true" className="ml-1 inline h-3 w-3" />
@@ -94,12 +94,12 @@ export function SiteFooter() {
             ))}
           </div>
 
-          <div className="mt-8 flex flex-col gap-3 border-t border-cream/10 pt-6 text-[11.5px] text-cream/45 sm:flex-row sm:items-center sm:justify-between">
+          <div className="mt-8 flex flex-col gap-3 border-t border-cream/10 pt-6 text-[11.5px] text-cream/70 sm:flex-row sm:items-center sm:justify-between">
             <p>
-              © {new Date().getFullYear()} {site.legalName}. All rights reserved.
+              Â© {new Date().getFullYear()} {site.legalName}. All rights reserved.
             </p>
             <p className="max-w-[52ch] sm:text-right">
-              Redesign concept — not the official website. Photography and institutional content belong to GFCCT.
+              Redesign concept â€” not the official website. Photography and institutional content belong to GFCCT.
             </p>
           </div>
         </div>
