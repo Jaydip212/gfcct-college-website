@@ -96,10 +96,10 @@ export function SiteFooter() {
 
           <div className="mt-8 flex flex-col gap-3 border-t border-cream/10 pt-6 text-[11.5px] text-cream/70 sm:flex-row sm:items-center sm:justify-between">
             <p>
-              Â© {new Date().getFullYear()} {site.legalName}. All rights reserved.
+              © {new Date().getFullYear()} {site.legalName}. All rights reserved.
             </p>
             <p className="max-w-[52ch] sm:text-right">
-              Redesign concept â€” not the official website. Photography and institutional content belong to GFCCT.
+              Redesign concept — not the official website. Photography and institutional content belong to GFCCT.
             </p>
           </div>
         </div>

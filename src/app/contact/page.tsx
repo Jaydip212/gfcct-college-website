@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { Clock, Mail, MapPin, Navigation, Phone } from "lucide-react";
 import { Container } from "@/components/layout/page-shell";
 import { PageHeader } from "@/components/ui/page-header";
@@ -9,7 +9,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Contact",
   description:
-    "Contact Greenfingers College of Computer and Technology, Akluj â€” address, phone, email and campus map.",
+    "Contact Greenfingers College of Computer and Technology, Akluj — address, phone, email and campus map.",
   path: "/contact",
 });
 

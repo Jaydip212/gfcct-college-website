@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -97,7 +97,7 @@ export function SearchDialog({ open, onClose }: SearchDialogProps) {
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             type="search"
-            placeholder="Search programmes, faculty, noticesâ€¦"
+            placeholder="Search programmes, faculty, notices…"
             aria-label="Search query"
             className="w-full bg-transparent text-[15px] text-ink outline-none placeholder:text-ink-soft/70"
           />
@@ -109,7 +109,7 @@ export function SearchDialog({ open, onClose }: SearchDialogProps) {
         <div className="max-h-[52vh] overflow-y-auto py-2">
           {results.length === 0 ? (
             <p className="px-5 py-8 text-sm text-ink-soft">
-              No results for â€œ{query}â€. Try a programme name, department or the word â€œadmissionâ€.
+              No results for “{query}”. Try a programme name, department or the word “admission”.
             </p>
           ) : (
             <ul aria-label="Search results">

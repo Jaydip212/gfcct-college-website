@@ -21,7 +21,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "About the college",
   description:
-    "The story, vision, mission and leadership of Greenfingers College of Computer and Technology, Akluj â€” founded in 2007 by Shri Shivparvati Sarvajanik Vikas Trust.",
+    "The story, vision, mission and leadership of Greenfingers College of Computer and Technology, Akluj — founded in 2007 by Shri Shivparvati Sarvajanik Vikas Trust.",
   path: "/about",
 });
 
@@ -80,7 +80,7 @@ export default function AboutPage() {
                   <div>
                     <dt className="text-[10.5px] uppercase tracking-[0.12em] text-ink-soft">Approval &amp; code</dt>
                     <dd className="mt-0.5 text-[13px] text-ink">
-                      {site.approval} Â· DTE {site.dteCode}
+                      {site.approval} · DTE {site.dteCode}
                     </dd>
                   </div>
                 </dl>
@@ -197,7 +197,7 @@ export default function AboutPage() {
                 id="principal-heading"
                 className="mt-4 max-w-[24ch] font-serif text-[clamp(1.9rem,3.3vw,2.7rem)] font-medium leading-[1.08] tracking-[-0.02em] text-ink"
               >
-                â€œEducation prepares a pupil for life.â€
+                “Education prepares a pupil for life.”
               </h2>
 
               <Quote aria-hidden="true" className="mt-6 h-7 w-7 text-gold" />
@@ -238,7 +238,7 @@ export default function AboutPage() {
               </div>
               <div>
                 <blockquote className="text-[15px] leading-relaxed text-cream/80">
-                  â€œ{trustMessage.body}â€
+                  “{trustMessage.body}”
                 </blockquote>
                 <a
                   href={trustMessage.sourceUrl}

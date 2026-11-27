@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { ArrowUpRight, BadgeCheck, Info } from "lucide-react";
 import { Container } from "@/components/layout/page-shell";
 import { PageHeader } from "@/components/ui/page-header";
@@ -36,7 +36,7 @@ export default function NaacIqacPage() {
           <div className="flex flex-wrap items-center gap-4">
             <span className="inline-flex items-center gap-2 rounded-full bg-gold/25 px-4 py-2 text-[11.5px] font-medium text-ink">
               <BadgeCheck aria-hidden="true" className="h-4 w-4 text-gold-deep" />
-              NAAC Accredited â€” B Grade
+              NAAC Accredited — B Grade
             </span>
             <span className="rounded-full border border-line px-4 py-2 text-[11.5px] text-ink-soft">
               ISO 21001:2018 Certified

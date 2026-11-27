@@ -30,7 +30,7 @@ export default async function HomePage() {
         <Container className="pb-16 pt-10 lg:pb-24 lg:pt-14">
           <div className="grid items-start gap-12 lg:grid-cols-[1.04fr_0.96fr] lg:gap-10">
             <div className="relative z-10 max-w-[38rem] lg:pt-4">
-              <Eyebrow>Akluj, Maharashtra Â· Since 2007</Eyebrow>
+              <Eyebrow>Akluj, Maharashtra · Since 2007</Eyebrow>
 
               <h1
                 id="hero-heading"
@@ -42,7 +42,7 @@ export default async function HomePage() {
 
               <p className="mt-7 max-w-[47ch] text-[16.5px] leading-relaxed text-ink-soft">
                 Greenfingers College of Computer and Technology prepares students from Akluj and the
-                surrounding villages for careers in software, data and computer science â€” teaching that is
+                surrounding villages for careers in software, data and computer science — teaching that is
                 built around the lab, not only the lecture.
               </p>
 
@@ -52,7 +52,7 @@ export default async function HomePage() {
                   <ArrowRight aria-hidden="true" className="h-4 w-4" />
                 </ButtonLink>
                 <ButtonLink href="/admissions" variant="outline">
-                  Admissions 2026â€“27
+                  Admissions 2026–27
                 </ButtonLink>
               </div>
 
@@ -153,7 +153,7 @@ export default async function HomePage() {
               </p>
               <p className="mt-5 text-[16.5px] leading-[1.75] text-ink-soft">
                 The college is affiliated to {site.affiliation}, approved by AICTE and accredited by NAAC
-                with a B grade. Its students come mostly from Akluj, Malshiras and the villages around â€”
+                with a B grade. Its students come mostly from Akluj, Malshiras and the villages around —
                 many of them the first in their family to attend college.
               </p>
 
@@ -169,7 +169,7 @@ export default async function HomePage() {
                 </div>
                 <div>
                   <dt className="text-[10px] uppercase tracking-[0.14em] text-ink-soft">Approval</dt>
-                  <dd className="mt-1 text-[13px] leading-snug text-ink">AICTE Â· DTE 16227</dd>
+                  <dd className="mt-1 text-[13px] leading-snug text-ink">AICTE · DTE 16227</dd>
                 </div>
                 <div>
                   <dt className="text-[10px] uppercase tracking-[0.14em] text-ink-soft">Accreditation</dt>
@@ -275,7 +275,7 @@ export default async function HomePage() {
           <SectionHeading
             eyebrow="Campus life"
             title={<span id="campus-heading">Beyond the timetable.</span>}
-            lead="NSS camps, sport, cultural programmes and a library that stays open to the campus â€” the part of college that students remember."
+            lead="NSS camps, sport, cultural programmes and a library that stays open to the campus — the part of college that students remember."
           />
 
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -451,7 +451,7 @@ export default async function HomePage() {
 
             <div className="relative grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
               <div>
-                <Eyebrow>Admissions 2026â€“27</Eyebrow>
+                <Eyebrow>Admissions 2026–27</Eyebrow>
                 <h2
                   id="cta-heading"
                   className="mt-5 max-w-[20ch] font-serif text-[clamp(2rem,3.6vw,3rem)] font-medium leading-[1.06] tracking-[-0.02em] text-ink"
@@ -477,7 +477,7 @@ export default async function HomePage() {
                   href={site.phoneHref}
                   className="mt-1 text-center text-[13px] text-ink-soft hover:text-ink lg:text-right"
                 >
-                  Admission office Â· {site.phone}
+                  Admission office · {site.phone}
                 </a>
               </div>
             </div>
